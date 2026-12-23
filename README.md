@@ -58,12 +58,12 @@ I'm an Informatics Engineering student at ITATS Surabaya and a developer at WebG
 <!--RECENT:START-->
 | Repository | Stack | Last push |
 |---|---|---|
-| [jadwalin](https://github.com/MasRizqi07/jadwalin) | TypeScript | 2d ago |
-| [Portfolio-Pacoel-V1](https://github.com/MasRizqi07/Portfolio-Pacoel-V1) | TypeScript | 3d ago |
-| [superapp-daerah](https://github.com/MasRizqi07/superapp-daerah) | TypeScript | 4d ago |
-| [nusaraya](https://github.com/MasRizqi07/nusaraya) | TypeScript | 5d ago |
-| [PAA-perancangan-analisis-algoritma](https://github.com/MasRizqi07/PAA-perancangan-analisis-algoritma) | C++ | 7d ago |
-| [AI_Pak_Kur_CLI](https://github.com/MasRizqi07/AI_Pak_Kur_CLI) | Python | 8d ago |
+| [umkmportal-app](https://github.com/MasRizqi07/umkmportal-app) | TypeScript | today |
+| [STACK_SyncPod](https://github.com/MasRizqi07/STACK_SyncPod) | TypeScript | yesterday |
+| [PBO-Java-Smt-3](https://github.com/MasRizqi07/PBO-Java-Smt-3) | Java | yesterday |
+| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | yesterday |
+| [Nexus-Ecosystem](https://github.com/MasRizqi07/Nexus-Ecosystem) | TypeScript | 2d ago |
+| [LokalNiaga](https://github.com/MasRizqi07/LokalNiaga) | TypeScript | 2d ago |
 <!--RECENT:END-->
 
 <br>

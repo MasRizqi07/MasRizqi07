@@ -58,12 +58,12 @@ I'm an Informatics Engineering student at ITATS Surabaya and a developer at WebG
 <!--RECENT:START-->
 | Repository | Stack | Last push |
 |---|---|---|
-| [umkmportal-app](https://github.com/MasRizqi07/umkmportal-app) | TypeScript | today |
-| [STACK_SyncPod](https://github.com/MasRizqi07/STACK_SyncPod) | TypeScript | yesterday |
-| [PBO-Java-Smt-3](https://github.com/MasRizqi07/PBO-Java-Smt-3) | Java | yesterday |
-| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | yesterday |
-| [Nexus-Ecosystem](https://github.com/MasRizqi07/Nexus-Ecosystem) | TypeScript | 2d ago |
-| [LokalNiaga](https://github.com/MasRizqi07/LokalNiaga) | TypeScript | 2d ago |
+| [Faktur-UMKM](https://github.com/MasRizqi07/Faktur-UMKM) | TypeScript | today |
+| [umkmportal-app](https://github.com/MasRizqi07/umkmportal-app) | TypeScript | yesterday |
+| [STACK_SyncPod](https://github.com/MasRizqi07/STACK_SyncPod) | TypeScript | 2d ago |
+| [PBO-Java-Smt-3](https://github.com/MasRizqi07/PBO-Java-Smt-3) | Java | 2d ago |
+| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | 2d ago |
+| [Nexus-Ecosystem](https://github.com/MasRizqi07/Nexus-Ecosystem) | TypeScript | 3d ago |
 <!--RECENT:END-->
 
 <br>

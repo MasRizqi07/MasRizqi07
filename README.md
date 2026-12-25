@@ -58,12 +58,12 @@ I'm an Informatics Engineering student at ITATS Surabaya and a developer at WebG
 <!--RECENT:START-->
 | Repository | Stack | Last push |
 |---|---|---|
+| [ai-coo](https://github.com/MasRizqi07/ai-coo) | TypeScript | today |
+| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | today |
+| [umkmportal-app](https://github.com/MasRizqi07/umkmportal-app) | TypeScript | today |
 | [Faktur-UMKM](https://github.com/MasRizqi07/Faktur-UMKM) | TypeScript | today |
-| [umkmportal-app](https://github.com/MasRizqi07/umkmportal-app) | TypeScript | yesterday |
-| [STACK_SyncPod](https://github.com/MasRizqi07/STACK_SyncPod) | TypeScript | 2d ago |
-| [PBO-Java-Smt-3](https://github.com/MasRizqi07/PBO-Java-Smt-3) | Java | 2d ago |
-| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | 2d ago |
-| [Nexus-Ecosystem](https://github.com/MasRizqi07/Nexus-Ecosystem) | TypeScript | 3d ago |
+| [toko_kiko](https://github.com/MasRizqi07/toko_kiko) | PHP | today |
+| [Portfolio-Pacoel-V1](https://github.com/MasRizqi07/Portfolio-Pacoel-V1) | TypeScript | today |
 <!--RECENT:END-->
 
 <br>

@@ -58,12 +58,12 @@ I'm an Informatics Engineering student at ITATS Surabaya and a developer at WebG
 <!--RECENT:START-->
 | Repository | Stack | Last push |
 |---|---|---|
-| [nusaraya](https://github.com/MasRizqi07/nusaraya) | TypeScript | today |
-| [ai-coo](https://github.com/MasRizqi07/ai-coo) | TypeScript | yesterday |
-| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | yesterday |
-| [umkmportal-app](https://github.com/MasRizqi07/umkmportal-app) | TypeScript | yesterday |
-| [Faktur-UMKM](https://github.com/MasRizqi07/Faktur-UMKM) | TypeScript | yesterday |
-| [toko_kiko](https://github.com/MasRizqi07/toko_kiko) | PHP | yesterday |
+| [BasisData_TA_07900](https://github.com/MasRizqi07/BasisData_TA_07900) | Python | today |
+| [saas-starter-project](https://github.com/MasRizqi07/saas-starter-project) | TypeScript | today |
+| [superapp-daerah](https://github.com/MasRizqi07/superapp-daerah) | TypeScript | today |
+| [nusaraya](https://github.com/MasRizqi07/nusaraya) | TypeScript | yesterday |
+| [ai-coo](https://github.com/MasRizqi07/ai-coo) | TypeScript | 2d ago |
+| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | 2d ago |
 <!--RECENT:END-->
 
 <br>

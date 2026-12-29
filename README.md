@@ -59,11 +59,11 @@ I'm an Informatics Engineering student at ITATS Surabaya and a developer at WebG
 | Repository | Stack | Last push |
 |---|---|---|
 | [BasisData_TA_07900](https://github.com/MasRizqi07/BasisData_TA_07900) | Python | today |
-| [saas-starter-project](https://github.com/MasRizqi07/saas-starter-project) | TypeScript | today |
-| [superapp-daerah](https://github.com/MasRizqi07/superapp-daerah) | TypeScript | today |
-| [nusaraya](https://github.com/MasRizqi07/nusaraya) | TypeScript | yesterday |
-| [ai-coo](https://github.com/MasRizqi07/ai-coo) | TypeScript | 2d ago |
-| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | 2d ago |
+| [saas-starter-project](https://github.com/MasRizqi07/saas-starter-project) | TypeScript | yesterday |
+| [superapp-daerah](https://github.com/MasRizqi07/superapp-daerah) | TypeScript | yesterday |
+| [nusaraya](https://github.com/MasRizqi07/nusaraya) | TypeScript | 2d ago |
+| [ai-coo](https://github.com/MasRizqi07/ai-coo) | TypeScript | 3d ago |
+| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | 3d ago |
 <!--RECENT:END-->
 
 <br>

@@ -58,12 +58,12 @@ I'm an Informatics Engineering student at ITATS Surabaya and a developer at WebG
 <!--RECENT:START-->
 | Repository | Stack | Last push |
 |---|---|---|
-| [jadwalin](https://github.com/MasRizqi07/jadwalin) | TypeScript | today |
-| [BasisData_TA_07900](https://github.com/MasRizqi07/BasisData_TA_07900) | Python | yesterday |
-| [PAA-perancangan-analisis-algoritma](https://github.com/MasRizqi07/PAA-perancangan-analisis-algoritma) | C++ | yesterday |
-| [saas-starter-project](https://github.com/MasRizqi07/saas-starter-project) | TypeScript | 2d ago |
-| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | 2d ago |
-| [superapp-daerah](https://github.com/MasRizqi07/superapp-daerah) | TypeScript | 4d ago |
+| [jadwalin](https://github.com/MasRizqi07/jadwalin) | TypeScript | yesterday |
+| [BasisData_TA_07900](https://github.com/MasRizqi07/BasisData_TA_07900) | Python | 2d ago |
+| [PAA-perancangan-analisis-algoritma](https://github.com/MasRizqi07/PAA-perancangan-analisis-algoritma) | C++ | 2d ago |
+| [saas-starter-project](https://github.com/MasRizqi07/saas-starter-project) | TypeScript | 3d ago |
+| [pangandekat](https://github.com/MasRizqi07/pangandekat) | TypeScript | 3d ago |
+| [superapp-daerah](https://github.com/MasRizqi07/superapp-daerah) | TypeScript | 5d ago |
 <!--RECENT:END-->
 
 <br>
